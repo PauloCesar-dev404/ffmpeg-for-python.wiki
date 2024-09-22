@@ -29,7 +29,8 @@ pip install ffmpeg-for-python
 from ffmpeg_for_python import FFmpeg
 
 ffmpeg = FFmpeg()
-ffmpeg.overwrite_output.input('input.mp4').output('output.mp4').run()
+for lines in ffmpeg.overwrite_output.input('input.mp4').output('output.mp4').run():
+  print(lines)
 ```
 
 
